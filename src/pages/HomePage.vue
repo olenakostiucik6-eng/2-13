@@ -53,6 +53,12 @@ function projectTitleFor(task) {
         </p>
       </section>
 
+      <f7-block>
+        <f7-button fill href="/server-data/">
+          Серверні дані D1
+        </f7-button>
+      </f7-block>
+
       <!-- Загальна статистика завдань -->
       <section class="tf3-stat-grid">
         <div class="tf3-stat">
